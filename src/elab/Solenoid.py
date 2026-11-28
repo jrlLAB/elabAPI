@@ -1,4 +1,5 @@
 from .main import instrument
+import time
 
 class Solenoid(instrument):
 
@@ -9,8 +10,11 @@ class Solenoid(instrument):
         if self.verbose == True:
             print(f'{self.model} connected on {com_port} at {self.baud_rate} bits/s')
 
-    def on(self,n):
+    def on(self):
         self.send_comm(1)
+        time.sleep(1)
 
-    def off(self,n):
+
+    def off(self):
         self.send_comm(0)
+        time.sleep(1)
