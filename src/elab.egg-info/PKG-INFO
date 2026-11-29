@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: elab
+Version: 1.0.0
+Summary: Open source lab automation control for electrochemical experiments
+Author: Michael Pence
+Author-email: mapence2@illinois.edu
+License: GPL3
+Keywords: Electrochemistry
+Requires-Python: >=3.6
+License-File: LICENSE
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: pyserial
+Requires-Dist: scipy
+Requires-Dist: scikit-learn
+Dynamic: author
+Dynamic: author-email
+Dynamic: keywords
+Dynamic: license
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
